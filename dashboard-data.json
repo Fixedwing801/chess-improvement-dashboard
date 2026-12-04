@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-04T04:49:59.383184+00:00",
+  "updated_at": "2026-12-04T05:10:19.342936+00:00",
   "games": {
     "discovered": 11241,
-    "analysed": 8603,
-    "waiting": 2638
+    "analysed": 8703,
+    "waiting": 2538
   },
   "results": {
-    "wins": 4140,
-    "draws": 310,
-    "losses": 4153,
+    "wins": 4190,
+    "draws": 314,
+    "losses": 4199,
     "score_rate_pct": 49.9,
-    "win_rate_pct": 48.12
+    "win_rate_pct": 48.14
   },
   "accuracy": {
     "user_average_cpl": 95.5,
-    "opponent_average_cpl": 92.1
+    "opponent_average_cpl": 92.0
   },
   "phases": [
     {
       "name": "Opening",
-      "average_cpl": 77.3,
-      "games_with_data": 8499
+      "average_cpl": 77.2,
+      "games_with_data": 8599
     },
     {
       "name": "Middlegame",
-      "average_cpl": 116.3,
-      "games_with_data": 7812
+      "average_cpl": 116.4,
+      "games_with_data": 7902
     },
     {
       "name": "Endgame",
-      "average_cpl": 56.0,
-      "games_with_data": 2085
+      "average_cpl": 55.9,
+      "games_with_data": 2115
     }
   ],
   "time_controls": [
     {
       "name": "Blitz",
-      "games": 6184,
-      "average_cpl": 93.4
+      "games": 6281,
+      "average_cpl": 93.3
     },
     {
       "name": "Bullet",
@@ -46,8 +46,8 @@
     },
     {
       "name": "Daily",
-      "games": 178,
-      "average_cpl": 95.4
+      "games": 181,
+      "average_cpl": 94.9
     },
     {
       "name": "Rapid",
@@ -58,19 +58,19 @@
   "colours": [
     {
       "name": "White",
-      "games": 4304,
-      "average_cpl": 94.2
+      "games": 4352,
+      "average_cpl": 94.1
     },
     {
       "name": "Black",
-      "games": 4299,
+      "games": 4351,
       "average_cpl": 96.8
     }
   ],
   "playing_conditions": {
     "timezone": "Europe/London",
     "minimum_sample": 30,
-    "timestamped_games": 8603,
+    "timestamped_games": 8703,
     "untimed_games": 0,
     "time_of_day": [
       {
@@ -83,41 +83,41 @@
       },
       {
         "name": "Morning",
-        "games": 1213,
-        "score_pct": 51.3,
-        "average_cpl": 93.8,
+        "games": 1228,
+        "score_pct": 51.2,
+        "average_cpl": 93.9,
         "average_blunders": 2.36,
         "reliable": true
       },
       {
         "name": "Lunchtime",
-        "games": 800,
-        "score_pct": 50.7,
-        "average_cpl": 96.4,
-        "average_blunders": 2.48,
-        "reliable": true
-      },
-      {
-        "name": "Afternoon",
-        "games": 1641,
-        "score_pct": 50.1,
-        "average_cpl": 95.8,
+        "games": 807,
+        "score_pct": 50.8,
+        "average_cpl": 96.6,
         "average_blunders": 2.49,
         "reliable": true
       },
       {
+        "name": "Afternoon",
+        "games": 1671,
+        "score_pct": 50.2,
+        "average_cpl": 95.7,
+        "average_blunders": 2.48,
+        "reliable": true
+      },
+      {
         "name": "Evening",
-        "games": 1575,
+        "games": 1582,
         "score_pct": 51.1,
-        "average_cpl": 95.2,
+        "average_cpl": 95.3,
         "average_blunders": 2.48,
         "reliable": true
       },
       {
         "name": "Late night",
-        "games": 2996,
-        "score_pct": 48.5,
-        "average_cpl": 95.1,
+        "games": 3037,
+        "score_pct": 48.6,
+        "average_cpl": 94.9,
         "average_blunders": 2.45,
         "reliable": true
       }
@@ -132,132 +132,132 @@
       },
       {
         "name": "Morning",
-        "games": 906,
-        "score_pct": 51.9,
-        "average_cpl": 91.2,
+        "games": 921,
+        "score_pct": 51.8,
+        "average_cpl": 91.3,
         "reliable": true
       },
       {
         "name": "Lunchtime",
-        "games": 532,
-        "score_pct": 48.9,
-        "average_cpl": 95.4,
+        "games": 539,
+        "score_pct": 49.1,
+        "average_cpl": 95.6,
         "reliable": true
       },
       {
         "name": "Afternoon",
-        "games": 1128,
-        "score_pct": 50.5,
-        "average_cpl": 93.6,
+        "games": 1156,
+        "score_pct": 50.6,
+        "average_cpl": 93.5,
         "reliable": true
       },
       {
         "name": "Evening",
-        "games": 1137,
+        "games": 1143,
         "score_pct": 51.2,
-        "average_cpl": 93.6,
+        "average_cpl": 93.7,
         "reliable": true
       },
       {
         "name": "Late night",
-        "games": 2197,
+        "games": 2238,
         "score_pct": 48.6,
-        "average_cpl": 92.8,
+        "average_cpl": 92.6,
         "reliable": true
       }
     ],
     "day_of_week": [
       {
         "name": "Monday",
-        "games": 1455,
-        "score_pct": 50.3,
+        "games": 1471,
+        "score_pct": 50.4,
         "average_cpl": 93.0,
         "reliable": true
       },
       {
         "name": "Tuesday",
-        "games": 1385,
+        "games": 1395,
         "score_pct": 51.8,
         "average_cpl": 95.4,
         "reliable": true
       },
       {
         "name": "Wednesday",
-        "games": 1189,
+        "games": 1202,
         "score_pct": 50.6,
-        "average_cpl": 94.2,
+        "average_cpl": 94.3,
         "reliable": true
       },
       {
         "name": "Thursday",
-        "games": 1414,
+        "games": 1420,
         "score_pct": 48.1,
-        "average_cpl": 97.6,
+        "average_cpl": 97.5,
         "reliable": true
       },
       {
         "name": "Friday",
-        "games": 1233,
+        "games": 1248,
         "score_pct": 51.1,
-        "average_cpl": 94.8,
+        "average_cpl": 94.7,
         "reliable": true
       },
       {
         "name": "Saturday",
-        "games": 955,
-        "score_pct": 50.6,
-        "average_cpl": 98.5,
+        "games": 986,
+        "score_pct": 50.5,
+        "average_cpl": 98.4,
         "reliable": true
       },
       {
         "name": "Sunday",
-        "games": 972,
-        "score_pct": 46.3,
-        "average_cpl": 95.9,
+        "games": 981,
+        "score_pct": 46.4,
+        "average_cpl": 95.8,
         "reliable": true
       }
     ],
     "session_game_number": [
       {
         "name": "1",
-        "games": 2550,
-        "score_pct": 49.5,
+        "games": 2580,
+        "score_pct": 49.4,
         "average_cpl": 95.7,
         "reliable": true
       },
       {
         "name": "2",
-        "games": 1641,
-        "score_pct": 49.5,
+        "games": 1660,
+        "score_pct": 49.7,
         "average_cpl": 95.0,
         "reliable": true
       },
       {
         "name": "3",
-        "games": 1111,
-        "score_pct": 48.8,
-        "average_cpl": 97.0,
+        "games": 1127,
+        "score_pct": 49.2,
+        "average_cpl": 96.7,
         "reliable": true
       },
       {
         "name": "4",
-        "games": 748,
+        "games": 759,
         "score_pct": 45.5,
-        "average_cpl": 98.7,
+        "average_cpl": 98.4,
         "reliable": true
       },
       {
         "name": "5",
-        "games": 539,
-        "score_pct": 53.1,
-        "average_cpl": 89.9,
+        "games": 545,
+        "score_pct": 52.8,
+        "average_cpl": 89.7,
         "reliable": true
       },
       {
         "name": "6+",
-        "games": 2014,
-        "score_pct": 52.3,
-        "average_cpl": 95.2,
+        "games": 2032,
+        "score_pct": 52.2,
+        "average_cpl": 95.3,
         "reliable": true
       }
     ]
@@ -271,15 +271,15 @@
     },
     {
       "name": "Kings Pawn Opening 1...e5",
-      "games": 223,
+      "games": 227,
       "score_pct": 52.2,
-      "average_cpl": 116.5
+      "average_cpl": 115.9
     },
     {
       "name": "Scandinavian Defense 2.e5",
-      "games": 153,
-      "score_pct": 57.8,
-      "average_cpl": 89.2
+      "games": 157,
+      "score_pct": 58.3,
+      "average_cpl": 88.8
     },
     {
       "name": "Petrovs Defense Classical Variation",
@@ -289,9 +289,9 @@
     },
     {
       "name": "Petrovs Defense",
-      "games": 130,
-      "score_pct": 46.2,
-      "average_cpl": 108.0
+      "games": 131,
+      "score_pct": 45.8,
+      "average_cpl": 108.1
     },
     {
       "name": "Scandinavian Defense",
@@ -319,9 +319,15 @@
     },
     {
       "name": "Ponziani Opening",
-      "games": 89,
-      "score_pct": 56.2,
-      "average_cpl": 85.2
+      "games": 90,
+      "score_pct": 55.6,
+      "average_cpl": 84.9
+    },
+    {
+      "name": "Van t Kruijs Opening 1...e5",
+      "games": 85,
+      "score_pct": 47.1,
+      "average_cpl": 105.2
     },
     {
       "name": "Sicilian Defense OKelly Variation",
@@ -330,22 +336,16 @@
       "average_cpl": 90.8
     },
     {
-      "name": "Van t Kruijs Opening 1...e5",
-      "games": 83,
-      "score_pct": 48.2,
-      "average_cpl": 104.8
-    },
-    {
       "name": "Petrovs Defense Three Knights Game",
-      "games": 83,
-      "score_pct": 43.4,
-      "average_cpl": 95.6
+      "games": 84,
+      "score_pct": 42.9,
+      "average_cpl": 95.9
     },
     {
       "name": "Queens Pawn Opening Accelerated London System",
-      "games": 77,
-      "score_pct": 40.9,
-      "average_cpl": 101.2
+      "games": 78,
+      "score_pct": 41.7,
+      "average_cpl": 100.5
     },
     {
       "name": "Modern Defense with 1 e4",
@@ -355,9 +355,21 @@
     },
     {
       "name": "Queens Pawn Opening Chigorin Variation",
+      "games": 68,
+      "score_pct": 60.3,
+      "average_cpl": 100.1
+    },
+    {
+      "name": "Philidor Defense 3.Bc4",
       "games": 67,
-      "score_pct": 61.2,
-      "average_cpl": 99.9
+      "score_pct": 53.0,
+      "average_cpl": 79.6
+    },
+    {
+      "name": "Modern Defense with 1 e4 2.d4 Bg7",
+      "games": 67,
+      "score_pct": 37.3,
+      "average_cpl": 93.9
     },
     {
       "name": "Scotch Game",
@@ -366,22 +378,10 @@
       "average_cpl": 89.2
     },
     {
-      "name": "Modern Defense with 1 e4 2.d4 Bg7",
-      "games": 66,
-      "score_pct": 36.4,
-      "average_cpl": 94.2
-    },
-    {
-      "name": "Philidor Defense 3.Bc4",
-      "games": 65,
-      "score_pct": 51.5,
-      "average_cpl": 80.5
-    },
-    {
       "name": "Queens Pawn Opening Zukertort Chigorin Variation",
-      "games": 65,
-      "score_pct": 48.5,
-      "average_cpl": 102.8
+      "games": 66,
+      "score_pct": 47.7,
+      "average_cpl": 103.2
     },
     {
       "name": "Ponziani Opening Jaenisch Counterattack 4.d4 exd4",
@@ -391,15 +391,15 @@
     },
     {
       "name": "French Defense Normal Variation",
-      "games": 58,
-      "score_pct": 64.7,
-      "average_cpl": 90.0
+      "games": 59,
+      "score_pct": 65.3,
+      "average_cpl": 90.4
     },
     {
       "name": "French Defense Knight Variation",
-      "games": 57,
-      "score_pct": 46.5,
-      "average_cpl": 97.4
+      "games": 58,
+      "score_pct": 45.7,
+      "average_cpl": 98.8
     },
     {
       "name": "Sicilian Defense",
@@ -409,21 +409,21 @@
     },
     {
       "name": "Bishops Opening Berlin Defense",
-      "games": 52,
-      "score_pct": 60.6,
-      "average_cpl": 102.0
+      "games": 53,
+      "score_pct": 61.3,
+      "average_cpl": 101.6
     },
     {
       "name": "Queens Pawn Opening 1...d5 2.e3",
-      "games": 52,
-      "score_pct": 44.2,
-      "average_cpl": 93.1
+      "games": 53,
+      "score_pct": 43.4,
+      "average_cpl": 92.7
     },
     {
       "name": "Scotch Game 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "games": 49,
-      "score_pct": 50.0,
-      "average_cpl": 98.5
+      "games": 51,
+      "score_pct": 48.0,
+      "average_cpl": 97.1
     },
     {
       "name": "Ponziani Opening Jaenisch Counterattack 4.d4",
@@ -438,10 +438,10 @@
       "average_cpl": 126.9
     },
     {
-      "name": "Bishops Opening",
-      "games": 44,
-      "score_pct": 59.1,
-      "average_cpl": 127.7
+      "name": "Kings Pawn Opening Leonardis Variation",
+      "games": 45,
+      "score_pct": 47.8,
+      "average_cpl": 104.7
     }
   ],
   "safeguards": {
