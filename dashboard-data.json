@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-05T17:18:44.277290+00:00",
+  "updated_at": "2026-12-21T11:15:48.263763+00:00",
   "games": {
-    "discovered": 11247,
-    "analysed": 11247,
-    "waiting": 0
+    "discovered": 11316,
+    "analysed": 11277,
+    "waiting": 39
   },
   "results": {
-    "wins": 5445,
+    "wins": 5458,
     "draws": 385,
-    "losses": 5417,
+    "losses": 5434,
     "score_rate_pct": 50.1,
-    "win_rate_pct": 48.41
+    "win_rate_pct": 48.4
   },
   "accuracy": {
     "user_average_cpl": 93.0,
-    "opponent_average_cpl": 90.3
+    "opponent_average_cpl": 90.2
   },
   "phases": [
     {
       "name": "Opening",
-      "average_cpl": 73.7,
-      "games_with_data": 11142
+      "average_cpl": 73.6,
+      "games_with_data": 11172
     },
     {
       "name": "Middlegame",
-      "average_cpl": 114.6,
-      "games_with_data": 10273
+      "average_cpl": 114.5,
+      "games_with_data": 10302
     },
     {
       "name": "Endgame",
       "average_cpl": 55.7,
-      "games_with_data": 2695
+      "games_with_data": 2706
     }
   ],
   "time_controls": [
     {
       "name": "Blitz",
-      "games": 8034,
-      "average_cpl": 91.4
+      "games": 8064,
+      "average_cpl": 91.3
     },
     {
       "name": "Bullet",
@@ -58,12 +58,12 @@
   "colours": [
     {
       "name": "White",
-      "games": 5622,
-      "average_cpl": 91.7
+      "games": 5638,
+      "average_cpl": 91.6
     },
     {
       "name": "Black",
-      "games": 5625,
+      "games": 5639,
       "average_cpl": 94.3
     }
   ],
@@ -71,7 +71,7 @@
     "timezone": "Europe/London",
     "minimum_sample": 30,
     "timestamped_games": 11247,
-    "untimed_games": 0,
+    "untimed_games": 30,
     "time_of_day": [
       {
         "name": "Early morning",
@@ -265,15 +265,15 @@
   "openings": [
     {
       "name": "Kings Pawn Opening Kings Knight Variation",
-      "games": 434,
-      "score_pct": 54.1,
-      "average_cpl": 100.2
+      "games": 435,
+      "score_pct": 54.0,
+      "average_cpl": 100.4
     },
     {
       "name": "Kings Pawn Opening 1...e5",
-      "games": 272,
-      "score_pct": 52.2,
-      "average_cpl": 111.9
+      "games": 273,
+      "score_pct": 52.0,
+      "average_cpl": 111.8
     },
     {
       "name": "Scandinavian Defense 2.e5",
@@ -283,9 +283,9 @@
     },
     {
       "name": "Petrovs Defense Classical Variation",
-      "games": 186,
-      "score_pct": 51.9,
-      "average_cpl": 104.3
+      "games": 188,
+      "score_pct": 51.3,
+      "average_cpl": 104.7
     },
     {
       "name": "Petrovs Defense",
@@ -319,9 +319,9 @@
     },
     {
       "name": "Scotch Game",
-      "games": 109,
-      "score_pct": 55.0,
-      "average_cpl": 87.5
+      "games": 110,
+      "score_pct": 54.5,
+      "average_cpl": 87.6
     },
     {
       "name": "Sicilian Defense OKelly Variation",
@@ -349,9 +349,9 @@
     },
     {
       "name": "Scotch Game 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "games": 99,
-      "score_pct": 53.0,
-      "average_cpl": 92.3
+      "games": 100,
+      "score_pct": 53.5,
+      "average_cpl": 91.7
     },
     {
       "name": "Philidor Defense 3.Bc4",
@@ -373,21 +373,21 @@
     },
     {
       "name": "French Defense Knight Variation",
-      "games": 88,
-      "score_pct": 47.2,
-      "average_cpl": 92.9
+      "games": 89,
+      "score_pct": 46.6,
+      "average_cpl": 93.0
+    },
+    {
+      "name": "Caro Kann Defense 2.Nf3 d5",
+      "games": 82,
+      "score_pct": 50.6,
+      "average_cpl": 78.9
     },
     {
       "name": "Queens Pawn Opening Zukertort Chigorin Variation",
       "games": 81,
       "score_pct": 47.5,
       "average_cpl": 99.6
-    },
-    {
-      "name": "Caro Kann Defense 2.Nf3 d5",
-      "games": 80,
-      "score_pct": 49.4,
-      "average_cpl": 79.7
     },
     {
       "name": "Queens Pawn Opening 1...d5 2.e3",
@@ -403,9 +403,9 @@
     },
     {
       "name": "Bishops Opening Berlin Defense",
-      "games": 72,
-      "score_pct": 66.0,
-      "average_cpl": 95.8
+      "games": 73,
+      "score_pct": 66.4,
+      "average_cpl": 95.1
     },
     {
       "name": "Modern Defense with 1 e4",
@@ -439,9 +439,9 @@
     },
     {
       "name": "Queens Pawn Opening Zukertort Chigorin Variation 3.e3",
-      "games": 59,
-      "score_pct": 53.4,
-      "average_cpl": 74.7
+      "games": 60,
+      "score_pct": 54.2,
+      "average_cpl": 74.1
     }
   ],
   "safeguards": {
