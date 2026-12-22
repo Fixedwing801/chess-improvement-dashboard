@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-21T11:15:48.263763+00:00",
+  "updated_at": "2026-12-22T14:29:25.090933+00:00",
   "games": {
-    "discovered": 11316,
-    "analysed": 11277,
-    "waiting": 39
+    "discovered": 11323,
+    "analysed": 11292,
+    "waiting": 31
   },
   "results": {
-    "wins": 5458,
+    "wins": 5468,
     "draws": 385,
-    "losses": 5434,
+    "losses": 5439,
     "score_rate_pct": 50.1,
-    "win_rate_pct": 48.4
+    "win_rate_pct": 48.42
   },
   "accuracy": {
-    "user_average_cpl": 93.0,
+    "user_average_cpl": 92.9,
     "opponent_average_cpl": 90.2
   },
   "phases": [
     {
       "name": "Opening",
       "average_cpl": 73.6,
-      "games_with_data": 11172
+      "games_with_data": 11187
     },
     {
       "name": "Middlegame",
       "average_cpl": 114.5,
-      "games_with_data": 10302
+      "games_with_data": 10314
     },
     {
       "name": "Endgame",
       "average_cpl": 55.7,
-      "games_with_data": 2706
+      "games_with_data": 2707
     }
   ],
   "time_controls": [
     {
       "name": "Blitz",
-      "games": 8064,
+      "games": 8079,
       "average_cpl": 91.3
     },
     {
@@ -58,12 +58,12 @@
   "colours": [
     {
       "name": "White",
-      "games": 5638,
+      "games": 5645,
       "average_cpl": 91.6
     },
     {
       "name": "Black",
-      "games": 5639,
+      "games": 5647,
       "average_cpl": 94.3
     }
   ],
@@ -71,7 +71,7 @@
     "timezone": "Europe/London",
     "minimum_sample": 30,
     "timestamped_games": 11247,
-    "untimed_games": 30,
+    "untimed_games": 45,
     "time_of_day": [
       {
         "name": "Early morning",
@@ -271,9 +271,9 @@
     },
     {
       "name": "Kings Pawn Opening 1...e5",
-      "games": 273,
-      "score_pct": 52.0,
-      "average_cpl": 111.8
+      "games": 274,
+      "score_pct": 52.2,
+      "average_cpl": 111.7
     },
     {
       "name": "Scandinavian Defense 2.e5",
@@ -289,8 +289,8 @@
     },
     {
       "name": "Petrovs Defense",
-      "games": 167,
-      "score_pct": 45.2,
+      "games": 168,
+      "score_pct": 45.5,
       "average_cpl": 104.2
     },
     {
@@ -349,9 +349,9 @@
     },
     {
       "name": "Scotch Game 3...exd4 4.Nxd4 Nxd4 5.Qxd4",
-      "games": 100,
-      "score_pct": 53.5,
-      "average_cpl": 91.7
+      "games": 101,
+      "score_pct": 54.0,
+      "average_cpl": 90.9
     },
     {
       "name": "Philidor Defense 3.Bc4",
